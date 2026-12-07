@@ -1,0 +1,8 @@
+{
+  "name": "Remix bos029bentenna",
+  "description": "Imported from GitHub: uptsdnegeribentenna-pixel/bos029bentenna",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
